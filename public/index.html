@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Appointment Booker</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Reservar Cita</h1>
+
+    <form id="appointment-form">
+      <label>Nombre del cliente
+        <input name="client_name" required />
+      </label>
+      <label>Fecha
+        <input type="date" name="date" required />
+      </label>
+      <label>Hora
+        <input type="time" name="time" required />
+      </label>
+      <label>Tipo de servicio
+        <select name="service_type">
+          <option>Consulta</option>
+          <option>Revisión</option>
+        </select>
+      </label>
+      <button type="submit">Crear Cita</button>
+    </form>
+
+    <section>
+      <h2>Citas</h2>
+      <div>
+        <label>Filtrar por fecha
+          <input type="date" id="filter-date" />
+        </label>
+        <button id="refresh">Actualizar</button>
+      </div>
+      <table id="table">
+        <thead>
+          <tr><th>Fecha</th><th>Hora</th><th>Cliente</th><th>Servicio</th><th></th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="/main.js" type="module"></script>
+</body>
+</html>
